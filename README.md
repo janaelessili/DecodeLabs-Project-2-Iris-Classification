@@ -1,5 +1,5 @@
 # 🌸 Iris Data Classification Using AI
-### Project 2 — DecodeLabs Industrial Training Kit | Batch 2026
+> **DecodeLabs — Week 2 Internship Project**
 
 ---
 
@@ -135,3 +135,5 @@ Zero misclassifications on the test set.
 - **Overfitting vs Underfitting** — demonstrated via Elbow Method
 - **Confusion Matrix** — TP, FP, FN, TN breakdown
 - **F1 Score** — harmonic mean of precision and recall
+
+---
